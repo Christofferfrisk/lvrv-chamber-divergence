@@ -1,0 +1,73 @@
+samples: data/samples.tsv
+
+reference:
+  fasta: data/reference/GRCh38.primary_assembly.genome.fa
+  gtf: data/reference/gencode.v37.annotation.gtf
+  star_index: data/reference/star_index
+
+trimming:
+  adapter_5p: AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+  adapter_3p: AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+  min_length: 36
+  quality: 20
+
+alignment:
+  threads: 8
+  sjdb_overhang: 124
+  out_filter_mismatch_nmax: 5
+  out_filter_multimap_nmax: 10
+
+counting:
+  feature: exon
+  attribute: gene_id
+  strandedness: 2
+  threads: 8
+
+preprocess:
+  min_count: 10
+  min_samples: 5
+  vst_blind: false
+  batch_column: batch
+  design: "~ batch + chamber"
+
+wgcna:
+  soft_power_lv: 14
+  soft_power_rv: 14
+  min_module_size: 30
+  merge_threshold: 0.25
+  deepsplit: 2
+  network_type: signed
+  cor_type: bicor
+  max_block_size: 8000
+
+preservation:
+  n_permutations: 200
+  random_seed: 1
+
+deg:
+  alpha: 0.05
+  log2fc_threshold: 1.0
+
+chamber_specificity:
+  directional_pct: 95
+  min_degs_per_module: 3
+
+divergence:
+  min_genes_per_module: 3
+
+clustering:
+  k: 2
+  random_seed: 42
+  scale: true
+
+validation:
+  bootstrap_iterations: 1000
+  loocv: true
+  bootstrap_seed: 42
+
+figures:
+  dpi: 300
+  hf_colours:
+    Normal: "#2196F3"
+    HFpEF: "#FF9800"
+    HFrEF: "#F44336"

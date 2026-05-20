@@ -1,0 +1,7 @@
+sample	patient	chamber	hf_class	batch	fastq_r1	fastq_r2
+SLL01_LV	SLL01	LV	Normal	1	data/raw/SLL01_LV_R1.fastq.gz	data/raw/SLL01_LV_R2.fastq.gz
+SLL01_RV	SLL01	RV	Normal	1	data/raw/SLL01_RV_R1.fastq.gz	data/raw/SLL01_RV_R2.fastq.gz
+SLL02_LV	SLL02	LV	HFpEF	1	data/raw/SLL02_LV_R1.fastq.gz	data/raw/SLL02_LV_R2.fastq.gz
+SLL02_RV	SLL02	RV	HFpEF	1	data/raw/SLL02_RV_R1.fastq.gz	data/raw/SLL02_RV_R2.fastq.gz
+SLL03_LV	SLL03	LV	HFrEF	2	data/raw/SLL03_LV_R1.fastq.gz	data/raw/SLL03_LV_R2.fastq.gz
+SLL03_RV	SLL03	RV	HFrEF	2	data/raw/SLL03_RV_R1.fastq.gz	data/raw/SLL03_RV_R2.fastq.gz
